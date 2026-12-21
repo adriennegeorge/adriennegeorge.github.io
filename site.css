@@ -83,6 +83,9 @@ footer a{color:var(--teal)}
 .page>h1{margin-bottom:.6em}
 .page section+section{margin-top:clamp(40px,6cqw,94px)}
 .page .section-title{margin-bottom:.96em}
+.page .row .section-title{margin-bottom:0}
+.player .row h2{text-wrap:pretty}
+.player .row .meta{white-space:nowrap}
 .eyebrow,.meta{font-size:.92em;color:var(--teal);font-weight:445;line-height:1.43}
 .eyebrow{margin-bottom:1em}
 .intro{margin:0 0 2.4em;max-width:64em}
